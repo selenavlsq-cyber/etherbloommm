@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EtherBloom - Hecho de esencia pura</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #FFE7C1;
+      color: #444;
+      text-align: center;
+    }
+
+    header {
+      background: linear-gradient(135deg, #F2AAAE, #D0AAD1);
+      padding: 40px 20px;
+      color: white;
+    }
+
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+    }
+
+    nav {
+      background-color: #D0E9E9;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #444;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 15px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #F2AAAE;
+    }
+
+    .contenedor {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+      background: #fff8f5;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(50px);
+      transition: all 1s ease;
+    }
+
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      color: #D0AAD1;
+      margin-bottom: 10px;
+    }
+
+    button {
+      background-color: #F2AAAE;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: background 0.3s;
+      font-size: 1rem;
+    }
+
+    button:hover {
+      background-color: #D0AAD1;
+    }
+
+    .galeria {
+      display: none;
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .galeria img {
+      width: 200px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #D0E9E9;
+      padding: 20px;
+      color: #444;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    input, textarea {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EtherBloom</h1>
+    <p>Hecho de esencia pura 🌸</p>
+  </header>
+
+  <nav>
+    <a href="#joyeria">Joyería</a>
+    <a href="#vestidos">Vestidos</a>
+    <a href="#bolsos">Bolsos</a>
+    <a href="#accesorios">Accesorios</a>
+    <a href="#pedido">Hacer Pedido</a>
+  </nav>
+
+  <div class="contenedor">
+
+    <section id="joyeria">
+      <h2>💍 Joyería</h2>
+      <p>Anillos, collares, pulseras y piezas únicas hechas con amor.</p>
+      <button onclick="mostrarGaleria('joyas')">Ver joyería</button>
+      <div class="galeria" id="joyas">
+        <img src="imagenes/joyas1.jpg" alt="Anillos de oro">
+        <img src="imagenes/joyas2.jpg" alt="Collares">
+        <img src="imagenes/joyas3.jpg" alt="Pulseras">
+      </div>
+    </section>
+
+    <section id="vestidos">
+      <h2>👗 Vestidos</h2>
+      <p>Diseños juveniles, elegantes y únicos.</p>
+      <button onclick="mostrarGaleria('vestidosImgs')">Ver vestidos</button>
+      <div class="galeria" id="vestidosImgs">
+        <img src="imagenes/vestido1.jpg" alt="Vestido de flores">
+        <img src="imagenes/vestido2.jpg" alt="Vestido rosa corsé">
+        <img src="imagenes/vestido3.jpg" alt="Vestido rojo vino">
+      </div>
+    </section>
+
+    <section id="bolsos">
+      <h2>👜 Bolsos</h2>
+      <p>Detalles que completan tu look con elegancia.</p>
+      <button onclick="mostrarGaleria('bolsosImgs')">Ver bolsos</button>
+      <div class="galeria" id="bolsosImgs">
+        <img src="imagenes/bolso1.jpg" alt="Bolso blanco">
+        <img src="imagenes/bolso2.jpg" alt="Bolso beige">
+        <img src="imagenes/bolso3.jpg" alt="Bolso rosa pastel">
+      </div>
+    </section>
+
+    <section id="accesorios">
+      <h2>🌸 Accesorios</h2>
+      <p>Lentes, ganchos, pinzas y gorros para tu día a día.</p>
+      <button onclick="mostrarGaleria('accesoriosImgs')">Ver accesorios</button>
+      <div class="galeria" id="accesoriosImgs">
+        <img src="imagenes/accesorio1.jpg" alt="Lentes">
+        <img src="imagenes/accesorio2.jpg" alt="Ganchos para el pelo">
+        <img src="imagenes/accesorio3.jpg" alt="Gorro estético">
+      </div>
+    </section>
+
+    <section id="pedido">
+      <h2>📦 Hacer un pedido</h2>
+      <p>Completa tus datos y te contactaremos por WhatsApp 💬</p>
+      <form id="formPedido" onsubmit="enviarPedido(event)">
+        <input type="text" id="nombre" placeholder="Tu nombre" required>
+        <input type="text" id="producto" placeholder="Producto que deseas" required>
+        <textarea id="mensaje" placeholder="Detalles o preguntas" required></textarea>
+        <button type="submit">Enviar pedido por WhatsApp</button>
+      </form>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2025 EtherBloom | Hecho con esencia pura 💕</p>
+  </footer>
+
+  <script>
+    function mostrarGaleria(id) {
+      const galeria = document.getElementById(id);
+      galeria.style.display = galeria.style.display === "flex" ? "none" : "flex";
+    }
+
+    function enviarPedido(e) {
+      e.preventDefault();
+      const nombre = document.getElementById("nombre").value;
+      const producto = document.getElementById("producto").value;
+      const mensaje = document.getElementById("mensaje").value;
+      const texto = `Hola! Soy ${nombre}. Me gustaría pedir: ${producto}. Detalles: ${mensaje}`;
+      const url = `https://wa.me/50376295279?text=${encodeURIComponent(texto)}`;
+      window.open(url, "_blank");
+    }
+
+    // Animaciones al hacer scroll
+    window.addEventListener('scroll', () => {
+      document.querySelectorAll('section').forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) sec.classList.add('visible');
+      });
+    });
+  </script>
+
+</body>
+</html>
